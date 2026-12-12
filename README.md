@@ -32,4 +32,4 @@ node scripts/build.mjs --source http --from 2020-01-01 --missing-only
 
 ## License
 
-Boatrace Replay Links は [MIT license](LICENSE) の元で公開されています。
+Boatrace Replay Links は [MIT license](LICENSE) の下で公開されています。
